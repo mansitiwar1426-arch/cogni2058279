@@ -1,0 +1,99 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+header{
+background:black;
+color:white;
+text-align:center;
+padding:40px;
+border-bottom:5px solid red;
+}
+
+nav{
+background:#333;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:red;
+}
+
+.hero{
+background:white;
+padding:100px;
+text-align:center;
+animation:fadeIn 2s;
+}
+
+.btn{
+background:red;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+display:inline-block;
+margin-top:20px;
+border-radius:5px;
+}
+
+.features{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+text-align:center;
+border:1px solid #ddd;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+border-color:red;
+}
+
+.events{
+padding:50px;
+text-align:center;
+}
+
+.event-card{
+background:white;
+margin:20px auto;
+padding:20px;
+width:300px;
+border-left:5px solid red;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
